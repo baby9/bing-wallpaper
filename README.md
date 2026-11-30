@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg&w=1000)Nov-30: [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg&w=1000)Nov-29: [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg&w=1000)Nov-28: [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1920x1080.jpg&w=1000)Nov-27: [Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.AlpineBraies_EN-US6636326357_1920x1080.jpg&w=1000)Nov-03: [Lake Braies, Fanes‑Sennes‑Braies Nature Park, Dolomites, Italy (© leonid_tit/Getty Images)](https://www.bing.com/th?id=OHR.AlpineBraies_EN-US6636326357_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.HudsonBear_EN-US0297833232_1920x1080.jpg&w=1000)Nov-02: [Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)](https://www.bing.com/th?id=OHR.HudsonBear_EN-US0297833232_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.NativeBaskets_EN-US0205712064_1920x1080.jpg&w=1000)Nov-01: [Handmade baskets, Santa Fe, New Mexico (© Patrick Lane/Getty Images)](https://www.bing.com/th?id=OHR.NativeBaskets_EN-US0205712064_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.FrankfurtHalloween_EN-US0115213682_1920x1080.jpg&w=1000)Oct-31: [St. Bartholomew's Cathedral in Frankfurt, Germany (© AlxeyPnferov/Getty Images)](https://www.bing.com/th?id=OHR.FrankfurtHalloween_EN-US0115213682_UHD.jpg)<br><br>
