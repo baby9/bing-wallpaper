@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&w=1000)Dec-07: [American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg&w=1000)Dec-06: [Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg&w=1000)Dec-05: [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&w=1000)Dec-04: [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.RoseIsland_EN-US0952497192_1920x1080.jpg&w=1000)Nov-10: [Aerial view of Rose Island, The Bahamas (© Abstract Aerial Art/Getty Images)](https://www.bing.com/th?id=OHR.RoseIsland_EN-US0952497192_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.TrianaSpain_EN-US0872031458_1920x1080.jpg&w=1000)Nov-09: [Historic district of Triana, Seville, Spain (© Andrzej Rostek/Getty Images)](https://www.bing.com/th?id=OHR.TrianaSpain_EN-US0872031458_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_1920x1080.jpg&w=1000)Nov-08: [Lanterns for Diwali, Mumbai, Maharashtra, India (© Dinodia Photo/Getty Images)](https://www.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1920x1080.jpg&w=1000)Nov-07: [A bison in the grasslands of Theodore Roosevelt National Park, North Dakota (© Tandem Stock/Adobe Stock)](https://www.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg)<br><br>
