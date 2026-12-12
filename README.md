@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&w=1000)Dec-11: [Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg&w=1000)Dec-10: [Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1920x1080.jpg&w=1000)Dec-09: [Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg&w=1000)Dec-08: [Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.BlueHK_EN-US7870996687_1920x1080.jpg&w=1000)Nov-14: [Victoria Harbour, Hong Kong, China (© Juan Romero/Cavan Images)](https://www.bing.com/th?id=OHR.BlueHK_EN-US7870996687_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.AbrahamCanada_EN-US3455540217_1920x1080.jpg&w=1000)Nov-13: [Abraham Lake in Alberta, Canada (© Guang Cao/Getty Images)](https://www.bing.com/th?id=OHR.AbrahamCanada_EN-US3455540217_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.NorthWindow_EN-US1170338293_1920x1080.jpg&w=1000)Nov-12: [North Window, Arches National Park, Moab, Utah (© lightphoto/Getty Images)](https://www.bing.com/th?id=OHR.NorthWindow_EN-US1170338293_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.SunsetFlags_EN-US1046151448_1920x1080.jpg&w=1000)Nov-11: [American flags in a public park in upstate New York (© Matt Champlin/Getty Images)](https://www.bing.com/th?id=OHR.SunsetFlags_EN-US1046151448_UHD.jpg)<br><br>
