@@ -344,3 +344,4 @@
 ![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg&w=1000)Dec-10: [Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&w=1000)Dec-11: [Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg&w=1000)Dec-12: [Poinsettia plant (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg)<br><br>
+![](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg&w=1000)Dec-13: [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)<br><br>
