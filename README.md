@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&w=1000)Dec-16: [Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&w=1000)Dec-15: [Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&w=1000)Dec-14: [Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg&w=1000)Dec-13: [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.KnowledgeSculpture_EN-US9746703110_1920x1080.jpg&w=1000)Nov-19: [The ](https://www.bing.com/th?id=OHR.KnowledgeSculpture_EN-US9746703110_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.BarnOwlsUnite_EN-US9661992435_1920x1080.jpg&w=1000)Nov-18: [Pair of barn owls (© Zahoor Salmi/Getty Images)](https://www.bing.com/th?id=OHR.BarnOwlsUnite_EN-US9661992435_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.TrailCedars_EN-US2240500417_1920x1080.jpg&w=1000)Nov-17: [Trail of the Cedars, Glacier National Park, Montana (© DBushue Photography/Getty Images)](https://www.bing.com/th?id=OHR.TrailCedars_EN-US2240500417_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.GilaCliff_EN-US2139490645_1920x1080.jpg&w=1000)Nov-16: [Gila Cliff Dwellings National Monument, New Mexico (© Chiara Salvadori/Getty Images)](https://www.bing.com/th?id=OHR.GilaCliff_EN-US2139490645_UHD.jpg)<br><br>
