@@ -351,3 +351,4 @@
 ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg&w=1000)Dec-17: [First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg&w=1000)Dec-18: [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&w=1000)Dec-19: [Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)<br><br>
+![](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&w=1000)Dec-20: [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)<br><br>
