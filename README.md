@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg&w=1000)Dec-21: [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&w=1000)Dec-20: [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&w=1000)Dec-19: [Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg&w=1000)Dec-18: [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_1920x1080.jpg&w=1000)Nov-24: [Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)](https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1920x1080.jpg&w=1000)Nov-23: [Fiddlehead fern (© Reza Saputra/Getty Images)](https://www.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1920x1080.jpg&w=1000)Nov-22: [The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)](https://www.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.RedNice_EN-US9978351403_1920x1080.jpg&w=1000)Nov-21: [Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)](https://www.bing.com/th?id=OHR.RedNice_EN-US9978351403_UHD.jpg)<br><br>
