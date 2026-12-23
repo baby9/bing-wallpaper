@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg&w=1000)Dec-23: [The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg&w=1000)Dec-22: [Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg&w=1000)Dec-21: [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&w=1000)Dec-20: [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_1920x1080.jpg&w=1000)Nov-26: [Two wild tom turkeys (© davidsdodd/Getty Images)](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_1920x1080.jpg&w=1000)Nov-25: [Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)](https://www.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_1920x1080.jpg&w=1000)Nov-24: [Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)](https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1920x1080.jpg&w=1000)Nov-23: [Fiddlehead fern (© Reza Saputra/Getty Images)](https://www.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_UHD.jpg)<br><br>
