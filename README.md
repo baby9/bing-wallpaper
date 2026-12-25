@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg&w=1000)Dec-25: [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg&w=1000)Dec-24: [Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg&w=1000)Dec-23: [The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg&w=1000)Dec-22: [Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg&w=1000)Nov-28: [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1920x1080.jpg&w=1000)Nov-27: [Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_1920x1080.jpg&w=1000)Nov-26: [Two wild tom turkeys (© davidsdodd/Getty Images)](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_1920x1080.jpg&w=1000)Nov-25: [Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)](https://www.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg)<br><br>
