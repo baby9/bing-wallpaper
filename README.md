@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg&w=1000)Dec-28: [Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg&w=1000)Dec-27: [Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg&w=1000)Dec-26: [Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg&w=1000)Dec-25: [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1920x1080.jpg&w=1000)Dec-01: [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg&w=1000)Nov-30: [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg&w=1000)Nov-29: [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg&w=1000)Nov-28: [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg)<br><br>
