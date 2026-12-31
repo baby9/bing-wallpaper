@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg&w=1000)Dec-31: [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg&w=1000)Dec-30: [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg&w=1000)Dec-29: [Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg&w=1000)Dec-28: [Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&w=1000)Dec-04: [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&w=1000)Dec-03: [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1920x1080.jpg&w=1000)Dec-02: [The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1920x1080.jpg&w=1000)Dec-01: [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)<br><br>
