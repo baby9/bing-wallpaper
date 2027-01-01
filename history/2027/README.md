@@ -1,0 +1,1 @@
+![](https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_1920x1080.jpg&w=1000)Jan-01: [Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)<br><br>

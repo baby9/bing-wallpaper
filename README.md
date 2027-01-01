@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+![](https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_1920x1080.jpg&w=1000)Jan-01: [Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg&w=1000)Dec-31: [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg&w=1000)Dec-30: [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg&w=1000)Dec-29: [Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg)<br><br>
@@ -28,4 +29,3 @@
 ![](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg&w=1000)Dec-05: [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&w=1000)Dec-04: [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)<br><br>
 ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&w=1000)Dec-03: [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)<br><br>
-![](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1920x1080.jpg&w=1000)Dec-02: [The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)<br><br>
